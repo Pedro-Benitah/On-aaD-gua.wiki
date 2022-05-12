@@ -16,15 +16,15 @@
 > > O produto terá como as principais funcionalidades, a decantação cronometrada (imagem 1) e também um reservatório inteligente (imagem 2), em que indicará quando a decantação acabou e o indicador de nível de água (imagem 3), respectivamente, além de um sistema de filtragem (imagem 4) e despejo de resíduos decantados (imagem 5).
 
 ![image](https://user-images.githubusercontent.com/80503035/167967670-9bd2e1fe-1e03-4a30-9a4d-712e2703897c.png)
-### Imagem 1
+`Imagem 1` 
 
-### Imagem 2
+`Imagem 2`
 
-### Imagem 3
+`Imagem 3`
 ![image](https://user-images.githubusercontent.com/80503035/167967819-a0e2852f-59cc-4516-ae58-b46be38abbee.png)
-### Imagem 4
+`Imagem 4`
 
-### Imagem 5
+`Imagem 5`
 
 > Integrantes do projeto:
 > > Felipe Machado Dias Ramos;
