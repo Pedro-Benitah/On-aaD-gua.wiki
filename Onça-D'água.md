@@ -13,8 +13,7 @@
 > > LED's coloridos.
 
 > Funcionalidades do produto:
-> > O produto terá como as principais funcionalidades, a decantação cronometrada e também um reservatório inteligente,em que indicará quando a decantação acabou e o indicador de nível de água, respectivamente, além de um sistema de filtragem e despejo de resíduos decantados.
-![image](https://user-images.githubusercontent.com/80503035/167967075-a81218d1-c68b-4e35-9c7f-dd1cc84a2e2a.png)
+> > O produto terá como as principais funcionalidades, a decantação cronometrada (imagem 1) e também um reservatório inteligente (imagem 2), em que indicará quando a decantação acabou e o indicador de nível de água, respectivamente, além de um sistema de filtragem (imagem 3) e despejo de resíduos decantados (imagem 4).
 
 > Integrantes do projeto:
 > > Felipe Machado Dias Ramos;
