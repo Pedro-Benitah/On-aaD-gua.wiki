@@ -1,15 +1,14 @@
 # Welcome to the Onça D'água wiki!
 
-> O objetivo do projeto:
-> > Esse trabalho tem como propósito a análise das condições de vida da comunidade presente na Ilha das Onças e o desenvolvimento do protótipo de um sistema de captação e semi-tratamento de água que os auxilie com a sua péssima condição.
-> > Foram elencados os seguintes objetivos: visita à ilha para análise das condições de vida da comunidade; entrevistas com os moradores, que possuem grandes problemas em relação à água; desenvolvimento de um projeto que seja acessível e resolva o problema em questão.
-
 > Contexto do problema:
-> > Diversos problemas foram observados na vida cotidiana da ilha das onças, um dos principais foi a falta de água tratada para o uso nas hortas presentes na ilha. O fato é que, devido a excessividade de barro e outros elementos presentes no rio, a água é imprópria para uso, tanto para consumo quanto para irrigação. A terra das hortas também é seca demais para o plantio o que só agrava essa problemática, obrigando os moradores a viajarem até Belém em busca de água tratada, o que considerando os fatos não resolve o problema, já que essa necessidade torna imprescindível tomar a decisão de usar a água para consumo próprio ou para a irrigação de suas hortas. “São cerca de 820 famílias que habitam a Ilha das Onças e que convivem com  a  problemática  da  elevada  contaminação  destas  águas  por  coliformes totais  segundo  os  padrões  bacteriológicos  de  potabilidade  estabelecido  pela legislação  brasileira” (BRASIL.  Portaria  MS  n.  2.914,  de  12  de  dezembro  de 2011). Deve-se levar em consideração também o período de entressafra do açaí, que ocorre no mínimo uma vez por ano e faz com que os moradores percam grande parte de sua renda, assim ficando dependentes de seu plantio e artesanato.
+> > Diversos problemas foram observados na vida cotidiana da ilha das onças, um dos principais foi a falta de água tratada para o uso nas hortas presentes na ilha. O fato é que, devido ao excesso de barro e outros elementos presentes no rio, a água é imprópria para uso, tanto para consumo quanto para irrigação. A terra das hortas também é seca demais para o plantio, o que só agrava essa problemática, obrigando os moradores a viajarem até Belém em busca de água tratada, priorizando o seu uso para consumo próprio, ao invés da irrigação de suas hortas. “São cerca de 820 famílias que habitam a Ilha das Onças e que convivem com  a  problemática  da  elevada  contaminação  destas  águas  por  coliformes totais  segundo  os  padrões  bacteriológicos  de  potabilidade  estabelecido  pela legislação  brasileira” (BRASIL.  Portaria  MS  n.  2.914,  de  12  de  dezembro  de 2011). Deve-se levar em consideração também o período de entressafra do açaí, que ocorre no mínimo uma vez por ano e faz com que os moradores percam grande parte de sua renda, assim ficando dependentes de seu plantio e artesanato. 
+
+> O objetivo do projeto:
+> > Diante da necessidade da utilização de água tratada para irrigação das hortas, observou-se que uma das melhores soluções a serem apresentadas seria a de um sistema sustentável de decantação, filtragem e armazenamento da água para a irrigação que fosse acessível para comunidades carentes. Vale citar que este projeto é dedicado apenas à primeira instância do processo de tratamento de água, o que indica que será necessária a realização de outro procedimento após a passagem da água pelo SICFAA.
 
 > Tecnologias utilizadas:
 > > Microprocessador arduino;
-> > Sensor de nível de água analógico;
+> > Sensores de nível de água analógico;
 > > LED's coloridos.
 
 > Funcionalidades do produto:
